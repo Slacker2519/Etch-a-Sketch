@@ -25,7 +25,13 @@ function createGrid()
             justify-content: center;
             color: white;
         `
-        
+        square.addEventListener("mouseover", (event) => {
+            square.style.backgroundColor = '#7e4eac';
+        });
+
+        square.addEventListener("mouseout", (event) => {
+            square.style.backgroundColor = '#181818';
+        });
         container.appendChild(square);
     }
 
